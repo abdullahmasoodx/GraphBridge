@@ -1,5 +1,8 @@
 # GraphBridge
 
+## Screenshot
+
+![GraphBridge Grafana Dashboard](assets/screenshots/dashboard.png)
 **Connect any app, API, webhook, JSON file, or CSV file to Grafana in minutes.**
 
 GraphBridge is a lightweight developer tool that receives custom metrics from your applications and exposes them in a Prometheus-compatible `/metrics` endpoint. Prometheus scrapes GraphBridge, and Grafana displays the data in dashboards.
