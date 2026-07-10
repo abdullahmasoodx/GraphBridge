@@ -1,0 +1,10 @@
+{
+  "orders": {
+    "total": 120,
+    "failed": 4,
+    "pending": 8
+  },
+  "revenue": 1540.75,
+  "latency_ms": 210,
+  "active_users": 43
+}

@@ -1,0 +1,6 @@
+metric,value
+orders_total,120
+orders_failed,4
+revenue,1540.75
+latency_ms,210
+active_users,43

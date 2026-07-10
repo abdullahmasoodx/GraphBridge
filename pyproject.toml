@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphbridge"
+version = "0.1.0"
+description = "Connect APIs, webhooks, JSON files, and CSV files to Grafana through Prometheus metrics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "GraphBridge" }]
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "prometheus-client>=0.20.0",
+  "httpx>=0.27.0",
+  "PyYAML>=6.0.0",
+  "typer>=0.12.0",
+  "rich>=13.0.0"
+]
+
+[project.scripts]
+graphbridge = "graphbridge.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
